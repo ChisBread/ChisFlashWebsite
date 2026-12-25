@@ -94,6 +94,21 @@ const openSourceProjects = [
     },
     {
         name: {
+            zh: "ChisPocketCamera 相机卡",
+            en: "ChisPocketCamera",
+            ja: "ChisPocketCamera"
+        },
+        description: {
+            zh: "Game Boy Camera 烧录卡/合卡，基于在产芯片研发，无需原版MAC-GBD主控。",
+            en: "Game Boy Camera flashcart/multicart - Built with chips still in production. No original MAC-GBD controller required.",
+            ja: "『ポケットカメラ』などに対応したマルチフラッシュカート - 量産中のチップのみを使用する、オリジナルのMAC-GBDは不要。"
+        },
+        links: [
+            { label: "GitHub", url: "https://github.com/krovma/chis-pocket-camera" }
+        ]
+    },
+    {
+        name: {
             zh: "beggar_socket",
             en: "beggar_socket",
             ja: "beggar_socket"
